@@ -1,0 +1,25 @@
+{
+  "alunos": [
+    {
+      "nome": "Kauan Rocha",
+      "email": "kauan.rocha@novaroma.edu.br",
+      "Sexo": "MACHO",
+      "Idade": 19,
+      "id": "1"
+    },
+    {
+      "nome": "Pedro",
+      "email": "pedro.silva@novaroma.edu.br",
+      "Sexo": "MACHO",
+      "Idade": 20,
+      "id": "2"
+    },
+    {
+      "nome": "João Santos",
+      "email": "joao.santos@novaroma.edu.br",
+      "Sexo": "MACHO",
+      "Idade": 21,
+      "id": "3"
+    }
+  ]
+}
